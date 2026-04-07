@@ -1,0 +1,43 @@
+---
+title: GitHub Copilot SDK
+description: Comprehensive documentation for integrating GitHub Copilot into your applications.
+template: splash
+hero:
+  tagline: SDK for building Copilot-powered applications
+  actions:
+    - text: Installation
+      link: /github-copilot/sdk/getting-started/installation/
+      icon: download
+    - text: Quick Start
+      link: /github-copilot/sdk/getting-started/quickstart/
+      icon: rocket
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## SDK Sections
+
+Explore the GitHub Copilot SDK documentation:
+
+<CardGrid stagger>
+	<a href="/github-copilot/sdk/getting-started/" style="text-decoration: none; color: inherit;">
+		<Card title="Getting Started" icon="rocket">
+			Installation, authentication, and setup guides to integrate Copilot into your project.
+		</Card>
+	</a>
+	<a href="/github-copilot/sdk/guides/basic-usage/" style="text-decoration: none; color: inherit;">
+		<Card title="Guides" icon="book">
+			Learn how to use the SDK with code examples and best practices.
+		</Card>
+	</a>
+	<a href="/github-copilot/sdk/reference/api/" style="text-decoration: none; color: inherit;">
+		<Card title="API Reference" icon="document">
+			Complete API documentation with types, methods, and error handling.
+		</Card>
+	</a>
+	<a href="/github-copilot/" style="text-decoration: none; color: inherit;">
+		<Card title="Back to GitHub Copilot" icon="home">
+			Return to the GitHub Copilot hub.
+		</Card>
+	</a>
+</CardGrid>
